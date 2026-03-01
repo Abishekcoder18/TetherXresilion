@@ -1,0 +1,422 @@
+Design a complete modern web application UI called:
+
+“Urban Infrastructure Data Portal”
+
+This is a full-stack city infrastructure management system used by municipal corporations and smart city authorities.
+
+1️⃣ Problem Definition (UX Context)
+
+The system manages structured information about city infrastructure assets such as:
+
+Roads
+
+Water supply lines
+
+Electricity infrastructure
+
+Drainage systems
+
+Public facilities (schools, hospitals, parks)
+
+The system must allow:
+
+Creating infrastructure records
+
+Updating asset details
+
+Viewing and filtering assets
+
+Organizing infrastructure by category, department, status
+
+Viewing a real-time infrastructure health dashboard
+
+Design for:
+
+City administrators
+
+Engineers
+
+Policy makers
+
+Tone: Professional, Smart City, Government Tech, Clean, Data-focused.
+
+2️⃣ Application Structure (Information Architecture)
+
+Design the following layout:
+
+Sidebar Navigation
+
+Dashboard
+
+Infrastructure Assets
+
+Map View
+
+Maintenance
+
+Reports & Analytics
+
+Departments
+
+Citizen Complaints (optional enhancement)
+
+Settings
+
+Top bar:
+
+Search
+
+Notifications
+
+User profile dropdown
+
+City selector
+
+3️⃣ Core Screens to Design
+🟢 1. Dashboard Overview
+
+Include:
+
+Cards:
+
+Total Assets
+
+Active Assets
+
+Under Maintenance
+
+Critical Assets
+
+Overall City Health Score (%)
+
+Charts:
+
+Pie chart (Assets by Type)
+
+Bar chart (Assets by Status)
+
+Line graph (Maintenance over time)
+
+Section:
+🔥 “Top 5 Assets Requiring Immediate Attention”
+
+Show:
+
+Name
+
+Location
+
+Condition score
+
+Priority level badge (High / Medium / Low)
+
+🟢 2. Infrastructure Asset Management (CRUD)
+Asset List Page
+
+Table with:
+
+Asset ID
+
+Name
+
+Type
+
+Department
+
+Location
+
+Status (color coded)
+
+Condition Score
+
+Last Maintenance Date
+
+Action buttons (Edit, Delete, View)
+
+Filters:
+
+Type
+
+Status
+
+Department
+
+Date range
+
+Condition score slider
+
+Search bar at top.
+
+➕ Add / Edit Asset Form
+
+Form Fields:
+
+Asset Name
+
+Type (Dropdown)
+
+Department
+
+Location (Map picker)
+
+GPS Coordinates
+
+Status
+
+Condition Score (1–10 slider)
+
+Last Maintenance Date
+
+Upload Inspection Report
+
+Notes
+
+Buttons:
+
+Save
+
+Cancel
+
+🟢 3. Map View (GIS Visualization)
+
+Full-screen map layout.
+
+Features:
+
+Color-coded markers:
+
+Green = Healthy
+
+Yellow = Needs Maintenance
+
+Red = Critical
+
+Filter panel on left
+
+Click marker → open asset detail drawer
+
+Cluster markers when zoomed out
+
+Legend for status colors
+
+🟢 4. Asset Detail Page
+
+Show:
+
+Header:
+
+Asset Name
+
+Status badge
+
+Condition score meter
+
+Tabs:
+
+Overview
+
+Maintenance History
+
+Documents
+
+Activity Log
+
+Include:
+
+Timeline of maintenance events
+
+Cost history graph
+
+🟢 5. Maintenance Management
+
+List:
+
+Upcoming maintenance
+
+Overdue maintenance
+
+Scheduled tasks
+
+Calendar view toggle.
+
+Include:
+
+Assign engineer
+
+Set due date
+
+Mark completed
+
+🟢 6. Reports & Analytics
+
+Include:
+
+Charts:
+
+Budget allocation
+
+Asset performance trends
+
+Department efficiency
+
+Infrastructure health over time
+
+Button:
+
+Export PDF Report
+
+4️⃣ Infrastructure Status Overview Logic (Display Visually)
+
+Include a visual "City Health Score" indicator.
+
+Formula UI:
+City Health Score = Average of condition scores.
+
+Show:
+
+Circular progress indicator
+
+Breakdown:
+
+% Healthy
+
+% Maintenance
+
+% Critical
+
+Add a "Priority Ranking Panel" showing auto-calculated urgency score.
+
+Priority Formula:
+Priority Score = (10 - condition score) + (days since last maintenance / 30)
+
+Display:
+🔥 High Priority
+⚠ Medium
+✅ Low
+
+5️⃣ Optional Enhancements UI
+
+Design placeholder screens for:
+
+Role-Based Access Control (Admin / Engineer / Viewer)
+
+Citizen Complaint Submission Portal
+
+Budget Planning Simulator
+
+AI-based Predictive Maintenance Panel
+
+Real-time Notification Center
+
+Audit Logs
+
+API Integration Settings
+
+6️⃣ Design System Requirements
+
+Style:
+
+Modern GovTech aesthetic
+
+Clean dashboard style
+
+Light mode primary
+
+Optional dark mode
+
+Colors:
+
+Blue primary
+
+Green (Healthy)
+
+Yellow (Maintenance)
+
+Red (Critical)
+
+Components:
+
+Cards
+
+Tables
+
+Filters
+
+Modals
+
+Sliders
+
+Charts
+
+Map markers
+
+Tabs
+
+Notification badges
+
+Typography:
+
+Clean sans-serif
+
+Strong hierarchy
+
+Use:
+
+Rounded cards
+
+Soft shadows
+
+Minimal clutter
+
+Data-focused layout
+
+7️⃣ Development Planning View (UX Roadmap Screen)
+
+Design a final internal screen called:
+
+“System Architecture & Roadmap”
+
+Include:
+
+Phase 1:
+
+Database & CRUD
+
+Phase 2:
+
+Dashboard & Analytics
+
+Phase 3:
+
+Map Integration
+
+Phase 4:
+
+Maintenance Module
+
+Phase 5:
+
+AI & Automation
+
+Show as:
+
+Timeline / Kanban board style UI
+
+Deliverables
+
+Generate:
+
+Full desktop web app UI
+
+Responsive tablet layout
+
+Login screen
+
+Empty state designs
+
+Error states
+
+Loading states
+
+End result should look like:
+A real Smart City SaaS product ready for government deployment.
